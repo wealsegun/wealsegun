@@ -93,7 +93,7 @@ A **business management suite** for SMEs to manage invoicing, customer relations
 ---
 
 ## 📊 GitHub Stats
-[![GitHub Streak](https://streak-stats.demolab.com/?user=wealsegun)](https://git.io/streak-stats)  
+[![GitHub Streak](https://streak-stats.demolab.com/?user=wealsegun&theme=highcontrast)](https://git.io/streak-stats)  
 ![Olawale's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wealsegun&show_icons=true&theme=radical)
 
 ---
