@@ -93,9 +93,7 @@ A **business management suite** for SMEs to manage invoicing, customer relations
 ---
 
 ## 📊 GitHub Stats
-- name: GitHub Readme Streak Stats Action
-  uses: DenverCoder1/github-readme-streak-stats@v1.7.0
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=wealsegun&theme=dark&border=D47B7BB6)](https://git.io/streak-stats)  
+[![GitHub Streak](https://streak-stats.demolab.com/?user=wealsegun&theme=dark&border=D47B7BB6)](https://git.io/streak-stats)  
 ![Olawale's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wealsegun&show_icons=true&theme=radical)
 
 ---
