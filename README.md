@@ -1,106 +1,41 @@
-<h1 align="center">Hi, I'm Olawale Ogunleye 👋</h1>
-<h3 align="center">Senior Software Engineer | Full Stack Developer | Cloud Architect</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/ogunleye-olawale">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://twitter.com/wealsegun">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter" />
-  </a>
-  <a href="https://www.youtube.com/channel/UCjIFYv3KJaU8b4Rk2TLHrxQ">
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube" />
-  </a>
+  <img src="assets/hero.png" alt="Olawale Ogunleye: founder and senior software engineer building fintech and marketplace infrastructure for emerging markets" width="100%" />
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/ogunleye-olawale"><img src="assets/btn-linkedin.png" height="38" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/wealsegun"><img src="assets/btn-x.png" height="38" alt="X @wealsegun" /></a>
+  <a href="https://useeventa.com"><img src="assets/btn-eventa.png" height="38" alt="Eventa" /></a>
+  <a href="https://www.tradeswifts.com/"><img src="assets/btn-tradeswifts.png" height="38" alt="TradeSwifts" /></a>
+  <a href="https://ossofts.com"><img src="assets/btn-ossofts.png" height="38" alt="OSSOFTS" /></a>
+</p>
 
-## 🚀 About Me
+<br/>
 
-I’m **Olawale Ogunleye**, a **Senior Software Engineer** with **10+ years** of experience building and scaling world-class applications across **fintech, SaaS, and enterprise systems**.
+## What I'm building
 
-I thrive at the intersection of **product vision** and **technical execution**, transforming complex requirements into scalable, maintainable, and secure solutions.
+<a href="https://useeventa.com"><img src="assets/eventa.png" alt="Eventa: the trust layer for events" width="100%" /></a>
 
-💡 **Core beliefs:**
-- Software should be **built to last** — clean architecture, tested, and maintainable.
-- **User experience matters** as much as code quality.
-- Collaboration and mentorship are essential for long-term team success.
+<a href="https://www.tradeswifts.com/"><img src="assets/tradeswifts.png" alt="TradeSwifts: banking with no borders" width="100%" /></a>
 
----
+<a href="https://motsands.com"><img src="assets/motsands.png" alt="Motsands: we move what Nigeria builds" width="100%" /></a>
 
-## 📜 My Journey
+<a href="https://ossofts.com"><img src="assets/ossofts.png" alt="OSSOFTS: software built to run a business" width="100%" /></a>
 
-| Year | Milestone |
-|------|-----------|
-| 2013 | Started as a junior developer, mastering **.NET, C#, and SQL** |
-| 2016 | Transitioned to **full-stack development**, adding **React, Angular** |
-| 2018 | Led my first **enterprise SaaS project**, handling architecture & deployments |
-| 2020 | Moved into **cloud-native applications** with AWS & Azure |
-| 2021 | Founded **OS LIMITED** |
-| 2021 | Founded **OSSOFTS LLC**, a Global Software Company registerd in the USA|
-| 2025 | Founded **TradeSwift**, a cross-border fintech platform |
-| 2025 | Architecting and scaling distributed payment systems for emerging markets |
+<br/>
 
----
+## Past work
 
-## 🏆 Key Achievements
+<img src="assets/track.png" alt="Track record: Mercor, Compugeen UK, Andela, Tracware, NSIA Insurance, Quizac" width="100%" />
 
-- **Scaled** a fintech platform from MVP to 50k+ active users in under 18 months.  
-- Designed **secure payment gateways** integrating Stripe, Flutterwave, and PayPal.  
-- Built **multi-tenant enterprise applications** with role-based access control.  
-- Architected **real-time financial reporting systems** processing millions of transactions daily.  
-- Mentored **20+ junior and mid-level developers** into senior engineering roles.
+<br/>
 
----
+## Toolbox
 
-## 💼 Featured Projects
+<img src="assets/stack.png" alt="Tech stack: .NET, Node.js, NestJS, Angular, React, TypeScript, PostgreSQL, SQL Server, Azure, AWS, Docker, Kubernetes, Stripe" width="100%" />
 
-### 🔹 [TradeSwift](https://www.tradeswifts.com)
-**Cross-border payments platform** for emerging markets, enabling B2B companies to send and receive international payments with competitive FX rates.
+<br/>
 
-**Tech stack:** `React` `NestJS` `Prisma` `PostgreSQL` `AWS ECS` `Docker`
-
----
-
-### 🔹 Eazzy Transact
-Enterprise **financial transaction system** with bank API integrations, fraud prevention, and automated reconciliation.
-
-**Tech stack:** `.NET Core` `Angular` `Azure` `SQL Server`
-
----
-
-### 🔹 Tracware
-A **business management suite** for SMEs to manage invoicing, customer relationships, and analytics.
-
-**Tech stack:** `React` `Node.js` `Express` `MongoDB`
-
----
-
-## 🛠 Tech Toolbox
-
-**Languages:**  
-`JavaScript` `TypeScript` `C#` `SQL` `Python`
-
-**Frameworks & Libraries:**  
-`React` `Angular` `NestJS` `.NET Core` `Redux` `Material UI`
-
-**Cloud & DevOps:**  
-`AWS` `Azure` `Docker` `Kubernetes` `GitHub Actions` `CI/CD`
-
-**Databases:**  
-`PostgreSQL` `MySQL` `MongoDB` `SQL Server`
-
----
-
-## 📊 GitHub Stats
-[![GitHub Streak](https://streak-stats.demolab.com?user=wealsegun&theme=highcontrast&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
-![Olawale's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wealsegun&show_icons=true&theme=radical)
-
----
-
-## 🤝 Let’s Connect
-
-💬 I’m always open to discussing **new projects, collaborations, or mentoring opportunities**.  
-📫 Reach me at **[LinkedIn](https://www.linkedin.com/in/ogunleye-olawale)** or **[Twitter](https://twitter.com/wealsegun)**.
-
----
+<p align="center">
+  <sub>Open to conversations about <b>fintech</b>, <b>marketplaces</b> and <b>payments infrastructure</b> for emerging markets.<br/>The fastest way to reach me is <a href="https://www.linkedin.com/in/ogunleye-olawale">LinkedIn</a>.</sub>
+</p>
